@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 2:I[9766,[],""]
 3:I[8924,[],""]
-4:I[369,["619","static/chunks/619-ba102abea3e3d0e4.js","486","static/chunks/app/channels/ai-news/page-dac5d67c9af06c03.js"],"default"]
+4:I[369,["619","static/chunks/619-ba102abea3e3d0e4.js","486","static/chunks/app/channels/ai-news/page-7921430a9fd97e3d.js"],"default"]
 5:I[4431,[],"OutletBoundary"]
 7:I[5278,[],"AsyncMetadataOutlet"]
 9:I[4431,[],"ViewportBoundary"]
