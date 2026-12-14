@@ -3,7 +3,7 @@
 3:I[8924,[],""]
 4:I[21,["177","static/chunks/app/layout-40055b820fa02163.js"],"SiteFooter"]
 5:I[1959,[],"ClientPageRoot"]
-6:I[8210,["619","static/chunks/619-ba102abea3e3d0e4.js","279","static/chunks/279-40ffb78bf0b4a68b.js","761","static/chunks/761-6b7039338cc76b1e.js","930","static/chunks/930-02df0ef78c514a7a.js","974","static/chunks/app/page-19596efda03cf44d.js"],"default"]
+6:I[8210,["619","static/chunks/619-ba102abea3e3d0e4.js","279","static/chunks/279-40ffb78bf0b4a68b.js","761","static/chunks/761-3c7bddaaf6bc826a.js","930","static/chunks/930-02df0ef78c514a7a.js","974","static/chunks/app/page-19596efda03cf44d.js"],"default"]
 9:I[4431,[],"OutletBoundary"]
 b:I[5278,[],"AsyncMetadataOutlet"]
 d:I[4431,[],"ViewportBoundary"]
