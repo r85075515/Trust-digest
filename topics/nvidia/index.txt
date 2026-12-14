@@ -3,7 +3,7 @@
 3:I[8924,[],""]
 4:I[21,["177","static/chunks/app/layout-40055b820fa02163.js"],"SiteFooter"]
 5:I[1959,[],"ClientPageRoot"]
-6:I[4314,["619","static/chunks/619-ba102abea3e3d0e4.js","279","static/chunks/279-40ffb78bf0b4a68b.js","761","static/chunks/761-25ac0b775ec0768b.js","183","static/chunks/app/topics/nvidia/page-6d830b697b2b4f85.js"],"default"]
+6:I[4314,["619","static/chunks/619-ba102abea3e3d0e4.js","279","static/chunks/279-40ffb78bf0b4a68b.js","761","static/chunks/761-30ef9a337f080d7c.js","183","static/chunks/app/topics/nvidia/page-6d830b697b2b4f85.js"],"default"]
 9:I[4431,[],"OutletBoundary"]
 b:I[5278,[],"AsyncMetadataOutlet"]
 d:I[4431,[],"ViewportBoundary"]
