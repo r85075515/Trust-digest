@@ -27,7 +27,7 @@ Trust label: Single source — Both Stockholm University and Phys.org summarize 
 研究顯示大氣變暖並不會自動帶來更充沛的陸地河水，反而因海洋異常增溫改變大氣環流，使降水向海洋集中、陸地降水減少，進而加劇水文循環波動。這種劇烈的年際水資源震盪，對全球供水安全、水力發電與淡水生態系統構成直接風險。
 
 「來源異同」
-本卡檢視兩篇報導同一篇《科學》論文的來源：斯德哥爾摩大學（Stockholm University）於 2026 年 11 月 26 日發布的新聞稿，標題為「Record heat, less water: New study reveals global decline in surface water resources」，以及 Phys.org 於 2026 年 11 月 27 日刊出的報導，標題為「Why a warmer atmosphere doesn't guarantee more water in rivers」。兩者均源自同一研究論文鏈，核心統計數據與歸因一致，Phys.org 則更著重說明海洋上空降水增加而陸地降水減少的物理機制。
+本文檢視兩篇報導同一篇《科學》論文的來源：斯德哥爾摩大學（Stockholm University）於 2026 年 11 月 26 日發布的新聞稿，標題為「Record heat, less water: New study reveals global decline in surface water resources」，以及 Phys.org 於 2026 年 11 月 27 日刊出的報導，標題為「Why a warmer atmosphere doesn't guarantee more water in rivers」。兩者均源自同一研究論文鏈，核心統計數據與歸因一致，Phys.org 則更著重說明海洋上空降水增加而陸地降水減少的物理機制。
 
 「仍不確定」
 目前數據與機制歸因均來自該單一研究團隊的分析框架，2023 至 2024 年的劇烈下滑究竟屬於聖嬰現象與北大西洋暖化疊加的罕見事件，抑或全球水資源波動長期加劇的常態起點，仍待後續獨立觀測與多模型交叉驗證。

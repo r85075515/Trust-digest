@@ -31,7 +31,7 @@ Trust label: Single source — based on one peer-reviewed research article in Sc
 貧血、白血病與血小板低下等血液疾病構成沉重的全球健康負擔，在醫療資源受限的環境中尤為明顯。由於 CBC 是普及且低成本的第一線血液檢查，透過機器學習捕捉傳統人工判讀未必能察覺的複雜數值模式，有助於探索早期輔助篩檢工具的開發方向。
 
 「來源異同」
-本卡所列兩筆來源皆對應同一篇同儕審查論文，原文標題均為「Exploring complete blood count (CBC) data patterns for early detection of hematological disorders using machine learning」。Scientific Reports 刊載 2026 年 11 月 28 日發表的完整研究內容，Crossref 則僅提供該文獻的書目索引與 DOI 紀錄。
+本文所列兩筆來源皆對應同一篇同儕審查論文，原文標題均為「Exploring complete blood count (CBC) data patterns for early detection of hematological disorders using machine learning」。Scientific Reports 刊載 2026 年 11 月 28 日發表的完整研究內容，Crossref 則僅提供該文獻的書目索引與 DOI 紀錄。
 
 「仍不確定」
 模型對意義未明的單株造血等罕見血液疾病的分類表現仍有限。由於資料僅來自單一醫院的回顧性醫療紀錄，且尚未經過前瞻性臨床驗證，目前成果尚不能取代既有的臨床診斷流程。

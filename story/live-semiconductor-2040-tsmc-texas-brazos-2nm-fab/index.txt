@@ -24,14 +24,14 @@ TSMC's official December 17 release (Taipei time) and Reuters confirm the ~USD 2
 Still uncertain:
 Whether Governor Abbott signs the final JETI school tax-limitation agreement ahead of the reported December 24 deadline, when and how Brazos County Commissioners vote on the separate county property-tax abatement after authorizing negotiations on December 15, and exact groundbreaking and 2nm volume production schedules (as TSMC's official release did not specify target dates) remain unconfirmed.
 
-Trust label: High confidence (primary company press release, Reuters, official government, and independent news reports)12:Tc93,「發生了什麼事」
+Trust label: High confidence (primary company press release, Reuters, official government, and independent news reports)12:Tc9b,「發生了什麼事」
 台積電（TSMC）於 2026 年 12 月 17 日（台北時間）正式發布官方新聞稿，並獲路透社（Reuters）確認，宣布計畫於美國德州布拉索斯郡（Brazos County）興建並營運一座採用 2 奈米（2nm）先進製程的半導體晶圓廠。此案為台積電繼華盛頓州與亞利桑那州之後在美國的第三個生產基地，總資本支出預估約 USD 22.6 billion，預計直接創造超過 2,000 個高科技專業工作機會及數以萬計的營造與間接工作機會；台積電並指出已在當地展開購地作業、啟動場外實體作業，並向供應鏈夥伴下訂客製化設備與長交期廠務設施料件。回顧官方稿發布前的先期時間線：台積電亞利桑那子公司於 11 月 23 日提交德州「就業、能源、科技與創新法案」（JETI，編號 J0055）申請（11 月 24 日獲德州審計長推薦、12 月 10 日獲學院站獨立學區董事會 6 比 0 通過）；德州州長艾伯特（Greg Abbott）於 12 月 15 日宣布選址並提出德州半導體創新基金 USD 230 million 與德州企業基金 USD 31.485 million（含 USD 30,000 退伍軍人就業獎金）補助方案，列為「具 JETI 資格（qualified）」；布拉索斯郡委員會同日投票授權展開郡級減稅談判；台灣經濟部長龔明鑫則於 12 月 16 日（台積電正式公告前）受訪提及雙方仍在最後討論與州府審查階段。經重查截至目前進度，州府尚未公布 JETI 協議已簽署（報導所稱州長裁定截止期限為 12 月 24 日），布拉索斯郡亦尚未就獨立的郡級財產稅減免案進行最終表決。
 
 「為什麼重要」
 台積電 12 月 17 日官方稿確認布拉索斯郡約 USD 22.6 billion 2 奈米廠已進入購地與長交期設備下單階段，正式確立美國第三個製造基地布局；同時將已推進的企業與州級公告，與尚待簽署／表決的 JETI 協議及郡級減稅程序區分開來，有助精準掌握後續在地配套進度。
 
 「來源異同」
-台積電 12 月 17 日官方新聞稿與路透社均確認布拉索斯郡 2 奈米廠、約 USD 22.6 billion 資本支出、逾 2,000 個職缺及已購地、訂設備進度；德州州長辦公室 12 月 15 日新聞稿詳列 TSIF／TEF 補助金額與首期 2,099 個平均年薪約 USD 133,000 職缺，僅列該案具 JETI 資格而未提協議已簽；Texas Border Business（引述 KBTX、德州審計長辦公室、布拉索斯郡與學區文件）點出州長面臨 12 月 24 日 JETI 協議決定期限；FinanceFeeds（12 月 16 日）指出布拉索斯郡尚未表決郡級財產稅減免；NOWnews（12 月 16 日）所引述經濟部長龔明鑫說法屬台積電 12 月 17 日正式公告前之先期進度。
+台積電 12 月 17 日官方新聞稿與路透社均確認布拉索斯郡 2 奈米廠、約 USD 22.6 billion 資本支出、逾 2,000 個職缺及已購地、訂設備進度；德州州長辦公室 12 月 15 日新聞稿詳列 TSIF／TEF 補助金額與首期 2,099 個平均年薪約 USD 133,000 職缺，僅列該案具 JETI 資格而未提協議已簽；Texas Border Business（引述 KBTX、德州審計長辦公室、布拉索斯郡與學區文件）點出州長面臨 12 月 24 日 JETI 協議決定期限；Finance報導原文s（12 月 16 日）指出布拉索斯郡尚未表決郡級財產稅減免；NOWnews（12 月 16 日）所引述經濟部長龔明鑫說法屬台積電 12 月 17 日正式公告前之先期進度。
 
 「仍不確定」
 州長艾伯特是否於報導所稱 12 月 24 日期限前簽署 JETI 學區減稅協議、布拉索斯郡委員會於 12 月 15 日授權談判後何時正式表決郡級財產稅減免案，以及台積電官方稿未明列之具體動土與 2 奈米量產時程，均有待後續公布。

@@ -31,7 +31,7 @@ Trust label: Single source — based on one peer-reviewed Scientific Reports stu
 鄉村地區的寄生蟲防治計畫過去多聚焦於土源性蠕蟲。這項調查顯示原蟲感染已占多數，且半遊牧的本南族承受更高的蠕蟲與多重感染負擔，提示當地公衛政策需針對不同生活型態加強飲水衛生與原蟲篩檢。
 
 「來源異同」
-本卡列出的兩個來源皆指向同一篇研究，標題原文同為「Intestinal protozoan dominance over helminth infections among rural indigenous populations in Sarawak, Malaysian Borneo」。Scientific Reports 呈現完整調查數據與統計分析，而 Crossref 僅為該文獻的書目索引與 DOI 紀錄，並無額外報導或觀點差異。
+本文列出的兩個來源皆指向同一篇研究，標題原文同為「Intestinal protozoan dominance over helminth infections among rural indigenous populations in Sarawak, Malaysian Borneo」。Scientific Reports 呈現完整調查數據與統計分析，而 Crossref 僅為該文獻的書目索引與 DOI 紀錄，並無額外報導或觀點差異。
 
 「仍不確定」
 本研究採橫斷面設計，且樣本僅涵蓋卡皮特省單一省份的四個長屋社區，研究結果未必能直接推及砂拉越全境或其他族群聚落。

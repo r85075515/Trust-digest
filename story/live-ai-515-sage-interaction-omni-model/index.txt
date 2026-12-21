@@ -27,7 +27,7 @@ Trust label: Single source — Aura-V Intelligence summarizes the official Inter
 多數現有多模態語音系統仍受限於半雙工輪替對話，或在呼叫外部工具與長推理時陷入靜默等待。Sage-Interaction 以 9B 參數量級與寬鬆的 Apache 2.0 授權，將前台即時音視訊互動與後端非同步任務委派解耦，為開發即時語音視覺代理人提供可商用的開源基礎模型。
 
 「來源異同」
-本卡檢視兩篇同屬官方釋出鏈的來源：Hugging Face 官方模型卡頁面，標題為「internlm/Sage-Interaction · Hugging Face」（模型卡副標為「Sage-Interaction: An Omni Interaction Model with Agentic Task Delegation」），以及科技媒體 Aura-V Intelligence 於 2026 年 11 月 28 日發布的報導，標題為「InternLM releases Sage-Interaction, a 9B full-duplex multimodal model built on MiniCPM-o 4.5」。Aura-V Intelligence 的技術規格與評測數據均直接整理自官方模型卡，兩者事實一致。
+本文檢視兩篇同屬官方釋出鏈的來源：Hugging Face 官方模型卡頁面，標題為「internlm/Sage-Interaction · Hugging Face」（模型卡副標為「Sage-Interaction: An Omni Interaction Model with Agentic Task Delegation」），以及科技媒體 Aura-V Intelligence 於 2026 年 11 月 28 日發布的報導，標題為「InternLM releases Sage-Interaction, a 9B full-duplex multimodal model built on MiniCPM-o 4.5」。Aura-V Intelligence 的技術規格與評測數據均直接整理自官方模型卡，兩者事實一致。
 
 「仍不確定」
 文中引述的 FD-Bench v1.5 平均 80.73 分、FD-Bench v1 輪替延遲 1.29 秒、Daily Delegation 80.47 F1 與 Time Speak 85.96 F1 均為開發方自報數據，尚未經過獨立第三方評測機構驗證，實際硬體推論延遲與高噪音環境下的穩定度仍有待實測。

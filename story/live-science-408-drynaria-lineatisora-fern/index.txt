@@ -31,7 +31,7 @@ Trust label: Single source — All three outlets report from the same Chinese Ac
 釐清這項延續近兩百年的分類學誤判，有助於更精準掌握喜馬拉雅南緣山地的植物多樣性與演化脈絡。Drynaria lineatisora 為附生於樹幹的蕨類，分布於海拔 840 至 2,400 公尺山地，模式標本採自西藏墨脫海拔約 1,130 公尺的熱帶闊葉林，並延伸分布至緬甸北部與越南北部。將其從常見廣布種中獨立出來，能避免這類棲息於特定海拔帶的山地物種在生物多樣性評估中被低估或忽略。
 
 「來源異同」
-本卡引用的三則報導皆源自中國科學院針對該篇《Phytotaxa》論文發布的同一條新聞稿。機構一手來源中國科學院英文新聞，頁面實際標題為「New Fern Species Discovered After Nearly 200 Years of Being Mistaken for Another」，與科學新聞網站 Phys.org（頁面實際標題為「New fern species discovered after nearly 200 years of being mistaken for another」）完整保留了孢子囊群長度、鱗片顏色、掃描電鏡微米級尖刺特徵、84 個葉綠體基因分析以及墨脫至緬北、越北的海拔分布細節；Wisevoter（頁面實際標題為「Researchers Describe New Fern Species in China」）則以較精簡篇幅概述中國團隊發現新種與近兩百年誤認背景。
+本文引用的三則報導皆源自中國科學院針對該篇《Phytotaxa》論文發布的同一條新聞稿。機構一手來源中國科學院英文新聞，頁面實際標題為「New Fern Species Discovered After Nearly 200 Years of Being Mistaken for Another」，與科學新聞網站 Phys.org（頁面實際標題為「New fern species discovered after nearly 200 years of being mistaken for another」）完整保留了孢子囊群長度、鱗片顏色、掃描電鏡微米級尖刺特徵、84 個葉綠體基因分析以及墨脫至緬北、越北的海拔分布細節；Wisevoter（頁面實際標題為「Researchers Describe New Fern Species in China」）則以較精簡篇幅概述中國團隊發現新種與近兩百年誤認背景。
 
 「仍不確定」
 目前研究團隊尚未估算 Drynaria lineatisora 的野外族群規模，該物種在西藏墨脫、緬甸北部與越南北部的實際個體數量及受棲地干擾的風險程度仍待後續調查評估。

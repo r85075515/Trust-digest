@@ -24,8 +24,8 @@ Renewables Now, in "Wien Energie gets EUR-150m EIB loan for wind power rollout i
 What remains uncertain:
 The public disclosures do not specify the exact breakdown of megawatts between newly built wind farms and repowered sites, nor do they disclose the drawdown schedule for the remaining EUR 250 million within the EIB's EUR 400 million financing envelope.
 
-Trust label: Multi-source agreement — Renewables Now, Dealroom, and the European Investment Bank align on the EUR 150 million loan and 408 MW Austrian wind expansion scope.12:T8c9,「發生了什麼事」
-奧地利能源公用事業 Wien Energie GmbH 獲得歐洲投資銀行（EIB）提供 EUR 150 million 貸款，用於在 Lower Austria、Styria 與 Carinthia 三個聯邦州推動總裝置容量約 408 MW 的風電擴張計畫。該筆貸款於 2026 年 11 月 27 日由媒體依 EIB 揭露資訊報導；依 EIB 官方專案紀錄（專案編號 20260018），整項擴張計畫已於 2026 年 9 月 22 日獲 EIB 正式核准，總工程成本估計為 EUR 732 million，EIB 揭露的整體融資額度上限則為 EUR 400 million。計畫將於 2026 至 2029 年間執行，內容以新建風場為主，並納入既有風場的 repowering（汰舊換新）與增機，風場營收主要仰賴競價拍賣取得的上網電價溢價（feed-in premiums）。
+Trust label: Multi-source agreement — Renewables Now, Dealroom, and the European Investment Bank align on the EUR 150 million loan and 408 MW Austrian wind expansion scope.12:T8d1,「發生了什麼事」
+奧地利能源公用事業 Wien Energie GmbH 獲得歐洲投資銀行（EIB）提供 EUR 150 million 貸款，用於在 Lower Austria、Styria 與 Carinthia 三個聯邦州推動總裝置容量約 408 MW 的風電擴張計畫。該筆貸款於 2026 年 11 月 27 日由媒體依 EIB 揭露資訊報導；依 EIB 官方專案紀錄（專案編號 20260018），整項擴張計畫已於 2026 年 9 月 22 日獲 EIB 正式核准，總工程成本估計為 EUR 732 million，EIB 揭露的整體融資額度上限則為 EUR 400 million。計畫將於 2026 至 2029 年間執行，內容以新建風場為主，並納入既有風場的 repowering（汰舊換新）與增機，風場營收主要仰賴競價拍賣取得的上網電價溢價（報導原文-in premiums）。
 
 「為什麼重要」
 取得 EUR 150 million 長期政策性銀行貸款，為奧地利規模可觀的公用事業級風電建置奠定關鍵資金基礎。透過新建案場與既有風場汰舊換新並行，Wien Energie 得以在成熟風場廊道提升發電效率，並加速 2029 年前的再生能源容量擴張。

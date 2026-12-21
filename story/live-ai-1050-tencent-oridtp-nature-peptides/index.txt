@@ -31,7 +31,7 @@ Trust label: Multi-source agreement — The Nature paper and independent media r
 雙靶點胜肽可同時作用於兩條生理或免疫訊號路徑，而研究團隊將 ORIDTP 的程式碼、模型權重與資料全面開源，有助於學界與生技研發人員驗證並延伸應用於代謝與腫瘤藥物探索。
 
 「來源異同」
-期刊論文與獨立媒體報導對實驗數據與研究架構一致，僅論文刊出日期標示相差一日，本卡以 Nature 期刊頁的 2026 年 11 月 25 日為準。Nature 原文標題為「De novo design of high-potency dual-target therapeutic peptides with ORIDTP」，完整呈現設計流程與實驗數據；Pandaily 報導標題為「Tencent AI Designs Dual-Target Peptides for Obesity and Cancer in Nature Study」，同樣標示 11 月 25 日；ChosunBiz 報導標題為「Tencent uses AI to design obesity and cancer drug candidates」，標示日期為 2026 年 11 月 26 日，並補充指出騰訊已就相關技術申請三項專利。
+期刊論文與獨立媒體報導對實驗數據與研究架構一致，僅論文刊出日期標示相差一日，本文以 Nature 期刊頁的 2026 年 11 月 25 日為準。Nature 原文標題為「De novo design of high-potency dual-target therapeutic peptides with ORIDTP」，完整呈現設計流程與實驗數據；Pandaily 報導標題為「Tencent AI Designs Dual-Target Peptides for Obesity and Cancer in Nature Study」，同樣標示 11 月 25 日；ChosunBiz 報導標題為「Tencent uses AI to design obesity and cancer drug candidates」，標示日期為 2026 年 11 月 26 日，並補充指出騰訊已就相關技術申請三項專利。
 
 「仍不確定」
 目前全部研究結果均僅止於細胞與小鼠的臨床前實驗，完全尚未進行任何人體臨床試驗；研究作者亦明確提醒，小鼠實驗結果不得解讀為在臨床療效上優於 semaglutide，且未經修飾的胜肽在體內可能面臨半衰期較短的藥物動力學限制。
