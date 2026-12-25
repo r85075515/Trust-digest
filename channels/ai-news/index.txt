@@ -2,7 +2,7 @@
 2:I[9766,[],""]
 3:I[8924,[],""]
 4:I[21,["177","static/chunks/app/layout-40055b820fa02163.js"],"SiteFooter"]
-5:I[369,["619","static/chunks/619-ba102abea3e3d0e4.js","486","static/chunks/app/channels/ai-news/page-3863043b0d002462.js"],"default"]
+5:I[369,["619","static/chunks/619-ba102abea3e3d0e4.js","258","static/chunks/258-eab621b94421d2cf.js","486","static/chunks/app/channels/ai-news/page-c0ebd20dfbac4296.js"],"default"]
 6:I[4431,[],"OutletBoundary"]
 8:I[5278,[],"AsyncMetadataOutlet"]
 a:I[4431,[],"ViewportBoundary"]
